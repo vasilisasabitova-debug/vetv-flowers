@@ -1,0 +1,311 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #faf8f5;
+  color: #222222;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0dcd5;
+  padding: 15px 0;
+}
+
+.header-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222222;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #555555;
+  font-size: 15px;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  background-color: #3c523b;
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: #2b3c2a;
+}
+
+.btn-white {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Полноэкранный первый слайд */
+.hero {
+  height: 90vh;
+  background-color: #4a5948;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.hero-box {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 35px;
+  border-radius: 12px;
+  max-width: 650px;
+}
+
+.hero-city {
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.hero-text {
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+/* Секции */
+.section {
+  padding: 60px 0;
+}
+
+.section-beige {
+  background-color: #f1ede6;
+}
+
+.title {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555555;
+  margin-bottom: 30px;
+}
+
+/* Сетка из 3 колонок */
+.grid-3 {
+  display: flex;
+  gap: 20px;
+}
+
+.card, .work-card {
+  background-color: #ffffff;
+  border: 1px solid #e0dcd5;
+  border-radius: 10px;
+  padding: 18px;
+  flex: 1;
+}
+
+.card-img, .work-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+.card p {
+  color: #555555;
+  font-size: 15px;
+}
+
+/* Список шагов */
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.steps-list li {
+  background-color: #ffffff;
+  border: 1px solid #e0dcd5;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* О владелице */
+.about-box {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.about-img {
+  width: 340px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.text {
+  margin-bottom: 14px;
+  color: #444444;
+}
+
+.contacts-list {
+  list-style: none;
+  margin-top: 15px;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e0dcd5;
+}
+
+.contacts-list li {
+  margin-bottom: 6px;
+}
+
+/* Форма и результат */
+.order-box {
+  max-width: 650px;
+}
+
+.form-box {
+  background-color: #ffffff;
+  border: 1px solid #e0dcd5;
+  padding: 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-box label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.result-box {
+  margin-top: 25px;
+  background-color: #ffffff;
+  border: 2px solid #3c523b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.order-text {
+  background-color: #f4f2ee;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 12px 0;
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.contacts-alert {
+  background-color: #eef3ed;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.contacts-alert ul {
+  margin: 8px 0 8px 20px;
+}
+
+.small-note {
+  font-size: 13px;
+  color: #555555;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Подвал */
+.footer {
+  background-color: #f1ede6;
+  border-top: 1px solid #e0dcd5;
+  padding: 25px 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Адаптив под телефон */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+
+  .grid-3, .about-box {
+    flex-direction: column;
+  }
+
+  .about-img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+}

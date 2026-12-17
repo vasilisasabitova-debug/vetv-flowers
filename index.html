@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ветвь — цветочная мастерская</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Верхнее меню -->
+  <header class="header">
+    <div class="container header-box">
+      <a href="#" class="logo">Ветвь</a>
+      <ul class="menu">
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#steps">Как мы работаем</a></li>
+        <li><a href="#works">Примеры работ</a></li>
+        <li><a href="#about">О владелице</a></li>
+      </ul>
+      <a href="#order" class="btn">Обсудить оформление</a>
+    </div>
+  </header>
+
+  <!-- 1. Полноэкранный первый экран -->
+  <section class="hero" style="background-image: url('hero.jpeg');">
+    <div class="hero-box">
+      <p class="hero-city">Москва · Центр</p>
+      <h1 class="hero-title">Ветвь</h1>
+      <p class="hero-text">От вас — фото стола, вся флористика и сервировка — на нас!</p>
+      <a href="#order" class="btn btn-white">Обсудить оформление</a>
+    </div>
+  </section>
+
+  <!-- 2. Услуги -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="title">Наши услуги</h2>
+      <p class="subtitle">Нажмите на нужную услугу, чтобы перейти к оформлению заявки</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <img src="dinner.jpg" alt="Оформление обеденного стола" class="card-img">
+          <h3>Оформление обеденного стола</h3>
+          <p>Цветочные композиции и свечи для семейных ужинов и встреч с друзьями.</p>
+          <button type="button" class="btn btn-full" onclick="chooseService('Оформление обеденного стола')">
+            Обсудить оформление стола
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="interior.png" alt="Композиция в интерьер" class="card-img">
+          <h3>Композиция в интерьер</h3>
+          <p>Живые цветы для дома: подберём вазу и соберём композицию под вашу комнату.</p>
+          <button type="button" class="btn btn-full" onclick="chooseService('Композиция в интерьер')">
+            Обсудить интерьер
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="party.jpg" alt="Выезд на праздник" class="card-img">
+          <h3>Выезд на праздник</h3>
+          <p>Оформление дней рождения, годовщин и камерных домашних торжеств.</p>
+          <button type="button" class="btn btn-full" onclick="chooseService('Выезд на праздник')">
+            Обсудить праздник
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Как мы работаем -->
+  <section id="steps" class="section section-beige">
+    <div class="container">
+      <h2 class="title">Как мы работаем</h2>
+      <p class="subtitle">От вас — фото стола, вся флористика и сервировка — на нас!</p>
+
+      <ul class="steps-list">
+        <li>
+          <strong>1. Заполните заявку ниже</strong> — выберите услугу, район и примерную дату.
+        </li>
+        <li>
+          <strong>2. Нажмите «Скопировать заявку и отправить»</strong> — текст сохранится, а на экране появятся контакты.
+        </li>
+        <li>
+          <strong>3. Пришлите текст и фото стола</strong> — в Telegram или WhatsApp, чтобы мы предложили варианты и назвали точную цену.
+        </li>
+        <li>
+          <strong>4. Привезём и всё оформим</strong> — сами закупим цветы, привезём вазы и засервируем стол к приходу гостей.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. Примеры работ -->
+  <section id="works" class="section">
+    <div class="container">
+      <h2 class="title">Примеры работ</h2>
+      <p class="subtitle">Цена зависит от объёма работы, цветов и адреса выезда</p>
+
+      <div class="grid-3">
+        <div class="work-card">
+          <img src="dinner.jpg" alt="Семейный ужин" class="work-img">
+          <p><strong>Семейный ужин</strong> — сезонные цветы и свечи</p>
+        </div>
+        <div class="work-card">
+          <img src="interior.png" alt="Композиция в интерьер" class="work-img">
+          <p><strong>Композиция в интерьер</strong> — живые цветы в вазе для гостиной</p>
+        </div>
+        <div class="work-card">
+          <img src="party.jpg" alt="Выезд на праздник" class="work-img">
+          <p><strong>Выезд на праздник</strong> — праздничная сервировка стола</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. О владелице -->
+  <section id="about" class="section section-beige">
+    <div class="container about-box">
+      <img src="moms.jpg" alt="Ксения Сабитова" class="about-img">
+      <div>
+        <h2 class="title">О владелице мастерской</h2>
+        <p class="text">
+          Меня зовут <strong>Ксения Сабитова</strong>, я основательница цветочной мастерской «Ветвь» в Москве. Я сама закупаю свежие цветы и лично выезжаю на оформление домов и обеденных столов в центре города.
+        </p>
+        <p class="text">
+          Если вы пока не знаете точный бюджет — просто напишите мне, и я предложу подходящие варианты под ваш интерьер.
+        </p>
+        <ul class="contacts-list">
+          <li><strong>Телефон / WhatsApp:</strong> +7 985 643 77 70</li>
+          <li><strong>Telegram:</strong> @xenia_sabi</li>
+          <li><strong>Город:</strong> Москва (быстрый выезд в центральные районы)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Форма заявки -->
+  <section id="order" class="section">
+    <div class="container order-box">
+      <h2 class="title">Обсудить оформление</h2>
+      <p class="subtitle">Заполните поля — сайт соберёт готовую заметку для переписки с Ксенией</p>
+
+      <div class="form-box">
+        <label for="service">Что нужно оформить:</label>
+        <select id="service" class="input" onchange="toggleGuests()">
+          <option value="Оформление обеденного стола">Оформление обеденного стола</option>
+          <option value="Композиция в интерьер">Композиция в интерьер</option>
+          <option value="Выезд на праздник">Выезд на праздник</option>
+        </select>
+
+        <label for="date">Дата или примерный период:</label>
+        <input type="text" id="date" class="input" placeholder="Например: через две недели или 20 декабря">
+
+        <label for="place">Район или адрес в Москве:</label>
+        <input type="text" id="place" class="input" placeholder="Например: Арбат, Хамовники">
+
+        <div id="guests-block">
+          <label for="guests">Количество гостей (необязательно):</label>
+          <input type="text" id="guests" class="input" placeholder="Например: 8">
+        </div>
+
+        <label for="budget">Примерный бюджет (необязательно):</label>
+        <input type="text" id="budget" class="input" placeholder="Если не знаете — оставьте пустым">
+
+        <button type="button" class="btn btn-full" onclick="createOrder()">
+          Скопировать заметку и показать контакты
+        </button>
+      </div>
+
+      <!-- Блок, который появляется после нажатия на кнопку -->
+      <div id="result-box" class="result-box hidden">
+        <h3>Готовая заметка скопирована!</h3>
+        <pre id="order-text" class="order-text"></pre>
+        <div class="contacts-alert">
+          <p><strong>Куда отправить заметку и фото стола:</strong></p>
+          <ul>
+            <li>Telegram: <strong>@xenia_sabi</strong></li>
+            <li>WhatsApp / Телефон: <strong>+7 985 643 77 70</strong></li>
+          </ul>
+          <p class="small-note">Откройте мессенджер, вставьте скопированный текст и прикрепите 1–2 фото вашего стола или комнаты.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Мастерская «Ветвь»</strong> · Ксения Сабитова · Москва</p>
+      <p>Телефон / WhatsApp: +7 985 643 77 70 · Telegram: @xenia_sabi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
